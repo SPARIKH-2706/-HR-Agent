@@ -285,9 +285,9 @@ MIT — feel free to fork, learn from, and adapt.
 
 
 👤 Author
-Built by Neev Sahu
+Built by Suhani Parikh
 
-💼 https://www.linkedin.com/in/neev-sahu
-🐙 https://github.com/neevvvv
+💼https://www.linkedin.com/in/suhani-parikh-27sp06/
+🐙https://github.com/SPARIKH-2706
 
 If you found this interesting, a ⭐ on the repo would mean a lot.
